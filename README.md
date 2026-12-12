@@ -37,6 +37,7 @@ Unity 6, C#, Astro, GitHub Actions · [**Blog**](https://seolcw.github.io/lablog
 | Project | What it is | Stack |
 |---|---|---|
 | [Shift Magic Spell](https://github.com/seolcw/shift-magic-spell) | Solo game for GitHub Game Off 2026. [Play in browser](https://seolcw.itch.io/shift-magic-spell) | Unity, C# |
+| [Crash](https://github.com/seolcw/Crash) | Solo mobile driving game: collect coins while a tornado chases you | Unity, C# |
 | [Bingang](https://github.com/seolcw/bingang) | Empty classroom finder with AI recommendations | Python, FastAPI |
 | [Support agent](https://github.com/seolcw/capstone_team5) | Two-day capstone: making an LLM support agent more reliable and harder to manipulate | Python |
 | [Garim](https://github.com/seolcw/Garim) | Two-day hackathon: masks personal data in PDFs inside the browser | TypeScript |
@@ -60,8 +61,12 @@ Unity 6, C#, Astro, GitHub Actions · [**Blog**](https://seolcw.github.io/lablog
 
 **Other**
 
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-DD2C00?logo=firebase&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?logo=supabase&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?logo=figma&logoColor=white)
 ![Notion](https://img.shields.io/badge/Notion-000000?logo=notion&logoColor=white)
+![Mintlify](https://img.shields.io/badge/Mintlify-0D9373?logo=mintlify&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
 
 ## Experience

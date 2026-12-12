@@ -1,90 +1,83 @@
-# Changwon Seol | 설창원
+# Changwon Seol
 
-:8ball: Aim for Full-Stack Game Developer
+### Game Client Developer · Unity, C#
 
-<br>
+I make games in Unity, and I build the AI systems that help make them.
+My goal is to go past using AI as a coding assistant and design the whole development pipeline around it: implementation, testing, builds and publishing.
 
-## 👋 About Me
-Hi, I'm Changwon Seol, Game Developer.
+Computer Science & Engineering, Incheon National University, Korea<br>
+seruchangwon@gmail.com
 
-Currently honing my skills in Unity and C++ to create inovative gameplay experiences.
-My ultimate goal is to contribute to the global game industry by developing games that bring joy and excitement to players worldwide.
+## Featured Projects
 
-Feel free to reach out if you have any questions!
+### Magic Forge (마법공방의 대장장이)
 
-<br>
+In development. A story-driven crafting game where the player draws a weapon by hand and AI turns the sketch into a finished one. The result is judged against the customer's request and carries into the story.
+Made with a team at Hoegidong Makgulli, an intercollegiate game development club.
 
+**What I work on**
+- Tag system that scores a crafted weapon against the customer's request
+- AI evaluation of the player's sketch, connected to the Unity client
+- Crafting flow from sketch to delivery, with validation, failure handling and saving
 
-## 📫 Contact
+Unity 6, C# · [**About the game (Korean)**](https://hmgames.tistory.com/106) · Private team repository
 
-<p>
-  <a href="https://instagram.com/seolcw" target="_blank">
-    <img width="48" height="48" src="https://img.icons8.com/fluency/48/instagram-new.png" alt="instagram"/>
-  </a>
-  <a href="mailto:seruchangwon@gmail.com">
-    <img width="48" height="48" src="https://img.icons8.com/color/48/gmail-new.png" alt="gmail"/>
-  </a>
-</p>
+### Lab Log 60
 
-<br>
+An AI-automated content pipeline, built to turn one game development technique a day into a working Unity implementation, a Short and a blog post.
 
-## 🎓 Education
+- Each technique is a deterministic Unity scenario with a before and an after version
+- Videos are recorded from the command line, and the same scenarios are built into playable WebGL demos
+- GitHub Actions rebuilds and deploys the blog when a new post is pushed
 
-- **2026.03 ~ Present**, Department of Computer Science and Engineering, **Incheon National University** (Incheon, Korea)
-- **2022.03 ~ 2026.02**, School of Software, **Hallym University** (Chuncheon, Korea)
-  - *Completed 2 years including military service leave*
+Unity 6, C#, Astro, GitHub Actions · [**Blog**](https://seolcw.github.io/lablog60/) · [**YouTube**](https://www.youtube.com/@lab_log60) · [**Code**](https://github.com/seolcw/lablog60)
 
-<br>
+## Other Projects
 
-## 🏆 Competitions
+| Project | What it is | Stack |
+|---|---|---|
+| [Shift Magic Spell](https://github.com/seolcw/shift-magic-spell) | Solo game for GitHub Game Off 2026. [Play in browser](https://seolcw.itch.io/shift-magic-spell) | Unity, C# |
+| [Bingang](https://github.com/seolcw/bingang) | Empty classroom finder with AI recommendations | Python, FastAPI |
+| [Support agent](https://github.com/seolcw/capstone_team5) | Two-day capstone: making an LLM support agent more reliable and harder to manipulate | Python |
+| [Garim](https://github.com/seolcw/Garim) | Two-day hackathon: masks personal data in PDFs inside the browser | TypeScript |
+| [Procedural map](https://github.com/seolcw/Procedural_Map_Gen_Test) | Practice project: random town layout with roads connected by BFS | Unity, C# |
 
-| Date | Competition | Topic | Host | Rank | Award | Link |
-| --- | --- | --- | --- | --- | --- | --- |
-| 2025.11 | 2025 제8회 Hallym SW Week 경연대회: 정보보호 아이디어 공모전 | 일상 생활 속에서 정보보호를 제공할 수 있는 창의적이고 SW 구현 가능한 아이디어 | 한림대학교 SW중심사업단 | 1st | 🥇 금상 |  [Hallym Univ.](https://www.hallym.ac.kr/hlsw/3971/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGaGxzdyUyRjMzNSUyRjM3NjAwMiUyRmFydGNsVmlldy5kbyUzRnBhZ2UlM0Q0JTI2ZmluZFR5cGUlM0QlMjZmaW5kV29yZCUzRCUyNmZpbmRDbFNlcSUzRCUyNmZpbmRPcG53cmQlM0QlMjZyZ3NCZ25kZVN0ciUzRCUyNnJnc0VuZGRlU3RyJTNEJTI2cGFzc3dvcmQlM0QlMjY%3D) |
-| 2025.11 | 2025 제8회 Hallym SW Week 경연대회: 아이디어 해커톤 대회 | "안전불감"을 깨우는 창의적 해법 탐색 | 한림대학교 SW중심사업단 | 2nd | 🥈 은상 |  [Hallym Univ.](https://www.hallym.ac.kr/hlsw/3971/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGaGxzdyUyRjMzNSUyRjM3NjAwMiUyRmFydGNsVmlldy5kbyUzRnBhZ2UlM0Q0JTI2ZmluZFR5cGUlM0QlMjZmaW5kV29yZCUzRCUyNmZpbmRDbFNlcSUzRCUyNmZpbmRPcG53cmQlM0QlMjZyZ3NCZ25kZVN0ciUzRCUyNnJnc0VuZGRlU3RyJTNEJTI2cGFzc3dvcmQlM0QlMjY%3D) |
+<img src="https://raw.githubusercontent.com/seolcw/shift-magic-spell/HEAD/Docs/Media/gameplay.gif" alt="Shift Magic Spell gameplay" width="480">
 
-<br>
+## Tech Stack
 
-## 🚀 Projects
+**Game Client**
 
-| Period | Project Name | Topic | Key Features | Stack |
-| --- | --- | --- | --- |--- |
-| 2026.05 ~ Present | **Cat Catch** | Survivor-like, Multiplayer | Mob AI, Procedural Map Generation | Unity, C# |
+![Unity](https://img.shields.io/badge/Unity_6-000000?logo=unity&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?logo=dotnet&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?logo=cplusplus&logoColor=white)
+![WebGL](https://img.shields.io/badge/WebGL-990000?logo=webgl&logoColor=white)
 
-<br>
+**AI & Automation**
 
-## 💼 Experience
-🇺🇸 2025.07 ~ 2025.08: **Summer Global Program** at **Utah State University** (Logan, UT)
-  - Intensive English & Computer Science Program
+![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?logo=claude&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?logo=githubactions&logoColor=white)
 
-<br>         
+**Other**
 
-## 🌱 Studying Now
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?logo=supabase&logoColor=white)
+![Notion](https://img.shields.io/badge/Notion-000000?logo=notion&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
 
-- 2026.01 ~ Present: Intensive Algorithm Study using **C++** (Baekjoon Online Judge)
-- 2025.02 ~ Present: Studying **Japanese (JLPT)** for global game industry career
+## Experience
 
-<br>
+- 🎓 **Utah State University**, Summer Global Program · Intensive English and computer science, USA, 2025
 
-## Tools
+## Awards
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/unity/unity-original.svg" alt="unity" width="45" height="45"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/visualstudio/visualstudio-original.svg" alt="visualstudio" width="45" height="45"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" alt="git" width="45" height="45"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" alt="github" width="45" height="45"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/notion/notion-original.svg" alt="notion" width="45" height="45"/>
-      
-<br>
+- 🥇 **1st place** · Vibe Coding Contest, College of Information Technology, Incheon National University, 2026 ([Bingang](https://github.com/seolcw/bingang))
+- 🥇 **1st place** · Information Security Idea Contest, Hallym SW Week, 2025
+- 🥈 **2nd place** · Idea Hackathon, Hallym SW Week, 2025
 
-## Technology Stack
+## Currently Learning
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="50" height="50"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg" alt="csharp" width="50" height="50"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" alt="java" width="50" height="50"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" alt="mysql" width="50" height="50"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="python" width="50" height="50"/>&nbsp;
-          
-          
-          
-          
-          
+- Building AI agent workflows for Unity: implement, test, review, build
+- Algorithms in C++
+- Unreal Engine, by building a project in it

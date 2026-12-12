@@ -42,8 +42,6 @@ Unity 6, C#, Astro, GitHub Actions · [**Blog**](https://seolcw.github.io/lablog
 | [Garim](https://github.com/seolcw/Garim) | Two-day hackathon: masks personal data in PDFs inside the browser | TypeScript |
 | [Procedural map](https://github.com/seolcw/Procedural_Map_Gen_Test) | Practice project: random town layout with roads connected by BFS | Unity, C# |
 
-<img src="https://raw.githubusercontent.com/seolcw/shift-magic-spell/HEAD/Docs/Media/gameplay.gif" alt="Shift Magic Spell gameplay" width="480">
-
 ## Tech Stack
 
 **Game Client**

@@ -40,7 +40,7 @@ Unity 6, C#, Astro, GitHub Actions · [**Blog**](https://seolcw.github.io/lablog
 | [Bingang](https://github.com/seolcw/bingang) | Empty classroom finder with AI recommendations | Python, FastAPI |
 | [Support agent](https://github.com/seolcw/capstone_team5) | Two-day capstone: making an LLM support agent more reliable and harder to manipulate | Python |
 | [Garim](https://github.com/seolcw/Garim) | Two-day hackathon: masks personal data in PDFs inside the browser | TypeScript |
-| [Procedural map](https://github.com/seolcw/Procedural_Map_Gen_Test) | Practice project: random town layout with roads connected by BFS | Unity, C# |
+| [Procedural map](https://github.com/seolcw/Procedural-Town-Map) | Practice project: random town layout with roads connected by BFS | Unity, C# |
 
 ## Tech Stack
 
